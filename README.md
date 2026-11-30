@@ -45,8 +45,47 @@ An end-to-end data analytics project focused on analyzing household income, expe
 - Developed a star schema data model.
 - Created interactive Power BI dashboards using DAX and dynamic filters.
 
-## Dashboard Preview
-Dashboard screenshots will be added here.
+## Repository Structure
+
+| Folder | Description |
+|---|---|
+| [01_Dataset](01_Dataset) | Synthetic household dataset with 100,000 records |
+| [02_Python](02_Python) | EDA and data quality validation scripts |
+| [03_SQL](03_SQL) | MySQL database and analytical queries |
+| [04_PowerBI](04_PowerBI) | Interactive Power BI dashboard |
+| [05_Documentation](05_Documentation) | Project presentation and validation report |
+
+## Key Findings
+- Identified 21 data quality issues using 15 validation rules.
+- Analyzed household income and expenditure patterns.
+- Evaluated regional and rural-urban financial differences.
+
+## Project Limitations
+- The project uses synthetic data.
+- Findings are for analytical and educational purposes.
+- Power BI Desktop is required to explore the interactive dashboard.
+- MySQL setup is required to reproduce database-connected analysis.
+## Repository Structure
+
+| Folder | Description |
+|---|---|
+| [01_Dataset](01_Dataset) | Synthetic household dataset with 100,000 records |
+| [02_Python](02_Python) | EDA and data quality validation scripts |
+| [03_SQL](03_SQL) | MySQL database and analytical queries |
+| [04_PowerBI](04_PowerBI) | Interactive Power BI dashboard |
+| [05_Documentation](05_Documentation) | Project presentation and validation report |
+
+## Key Findings
+- Identified 21 data quality issues using 15 validation rules.
+- Analyzed household income and expenditure patterns.
+- Evaluated regional and rural-urban financial differences.
+
+## Project Limitations
+- The project uses synthetic data.
+- Findings are for analytical and educational purposes.
+- Power BI Desktop is required to explore the interactive dashboard.
+- MySQL setup is required to reproduce database-connected analysis.
+
 
 ## Author
 Medara Bharath Sai Chandra
